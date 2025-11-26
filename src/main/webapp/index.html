@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Banco Altair</title>
+</head>
+<body>
+
+	<h1 id="titulo">Banco Altair</h1>
+    <p id="saldoTexto">Saldo: 0€</p>
+
+    <h2>Opciones</h2>
+
+    <p>Ingresar</p>
+   <input type="number" id="ingreso">
+    <button onclick="ingresar()">Ingresar</button>
+       
+    <p>Retirar </p>
+ 	<input type="number" id="retirar">
+    <button onclick="retirar()">Retirar</button>
+    
+   
+    <p>Invertir</p>
+    <input type="number" id="inversion">
+    <button onclick="invertir()">Invertir</button>
+    
+     <p>Nombre completo </p>
+    <input type="text" id="nombre">
+    <button onclick="nombreCompleto()">Enviar</button>
+    
+     <p>Confirmación de uso<p>
+    <label><input type="checkbox" id="confirmacion" > Confirmo que entiendo las condiciones</label>
+   
+    
+   
+    <h2>Inversión</h2>
+    <ul id="listaInversion"></ul>
+   
+    
+    <script src="javascript.js"> </script>
+    
+</body>
+</html>
